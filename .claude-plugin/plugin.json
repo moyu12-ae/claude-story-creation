@@ -1,0 +1,10 @@
+{
+  "name": "story-creation",
+  "version": "2.0.0",
+  "description": "基于罗伯特·麦基虚构艺术三部曲的工程化故事创作管道：前期设计 → 中期写作 → 验收评审，三 Agent 分工协作",
+  "author": {
+    "name": "moyu12-ae"
+  },
+  "keywords": ["故事创作", "小说写作", "剧本", "麦基", "人物设计", "对白", "叙事"],
+  "license": "MIT"
+}
